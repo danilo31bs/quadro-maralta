@@ -44,7 +44,7 @@ const MEMBROS = [
   { "nome": "Skips", "classe": "Maga", "meritos": 43491 },
   { "nome": "Styron", "classe": "Ilusionista", "meritos": 41241 },
   { "nome": "Agamenon", "classe": "Clérigo", "meritos": 750, "obsidiana": true },
-  { "nome": "Cardnali's", "classe": "Guerreiro", "meritos": 674, "obsidiana": true },
+  { "nome": "Cardnali's", "classe": "Guerreiro", "meritos": 884, "obsidiana": true },
   { "nome": "Eredin", "classe": "Feiticeiro", "meritos": 884, "obsidiana": true },
   { "nome": "Kamarada", "classe": "Paladino", "meritos": 1051.5, "obsidiana": true },
   { "nome": "Sylas", "classe": "Mago", "meritos": 884, "obsidiana": true },
